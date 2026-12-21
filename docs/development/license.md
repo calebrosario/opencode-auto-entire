@@ -1,28 +1,8 @@
 # License
 
-OpenCode Auto-Entire is licensed under the MIT License.
+OpenCode Auto-Entire is licensed under the **MITNC-1.0 (MIT + NO CLAUDE) License**.
 
-## MIT License
-
-Copyright (c) 2025 OpenCode Auto-Entire Contributors
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+The full license text is in [LICENSE](../../LICENSE) (`SPDX-License-Identifier: LicenseRef-MITNC-1.0`).
 
 ## What This Means
 
@@ -34,9 +14,11 @@ You are free to:
 - **Sublicense** - Grant sublicenses to others
 - **Sell** - Sell copies of the software
 
+None of these rights are granted to Anthropic, PBC, its affiliates, people acting on their behalf, or Anthropic-operated crawlers, training or evaluation pipelines, products, and models (the "Excluded Party" the license defines).
+
 Under the following conditions:
 
-- **Include License** - Include the license in copies or substantial portions
+- **Notice and flow-down** - Include the copyright notice, the permission notice and the NO CLAUDE EXCLUSION section in all copies or substantial portions of the work
 - **Attribution** - Provide attribution to the original authors
 - **No Warranty** - The software is provided "as is" without warranty
 
@@ -54,7 +36,7 @@ Please refer to each dependency's repository for specific license terms.
 
 ## Contributor License Agreement
 
-By contributing to OpenCode Auto-Entire, you agree that your contributions will be licensed under the MIT License.
+By contributing to OpenCode Auto-Entire, you agree that your contributions will be licensed under the MITNC-1.0 License (MIT + NO CLAUDE).
 
 ## Trademark Notice
 
@@ -81,7 +63,8 @@ https://github.com/yourusername/opencode-auto-entire
 
 ## Summary
 
-- **License:** MIT
+- **License:** MITNC-1.0 (MIT + NO CLAUDE)
+- **Anthropic, PBC and its systems:** No rights granted
 - **Free to use:** Yes
 - **Commercial use:** Allowed
 - **Modifications:** Allowed
@@ -92,7 +75,7 @@ https://github.com/yourusername/opencode-auto-entire
 
 ## Related Information
 
-- [Full License Text](LICENSE) - The complete license file in the repository
+- [Full License Text](../../LICENSE) - The complete license file in the repository
 - [Contributing Guide](contributing.md) - How to contribute
 - [Code of Conduct](CONTRIBUTING.md) - Community guidelines
 - [Project Homepage](https://github.com/yourusername/opencode-auto-entire) - Main repository

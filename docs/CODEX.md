@@ -296,4 +296,4 @@ policy:
 
 ## License
 
-MIT License - see [LICENSE](/LICENSE) for details.
+MITNC-1.0 (MIT + NO CLAUDE License) - see [LICENSE](/LICENSE) for details.
