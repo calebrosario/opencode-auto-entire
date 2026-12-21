@@ -121,4 +121,4 @@ This plugin monitors three critical components of AI-assisted development:
 
 ## License
 
-MIT License - see [LICENSE](development/license.md) for details.
+MITNC-1.0 (MIT + NO CLAUDE License) - see [LICENSE](development/license.md) for details.
