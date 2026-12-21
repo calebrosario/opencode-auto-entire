@@ -14,7 +14,7 @@ You are free to:
 - **Sublicense** - Grant sublicenses to others
 - **Sell** - Sell copies of the software
 
-None of these rights are granted to Anthropic, PBC, its affiliates, people acting on their behalf, or Anthropic-operated crawlers, training or evaluation pipelines, products, and models (the "Excluded Party" the license defines).
+None of these rights are granted to the "Excluded Party" the license defines: Anthropic, PBC and its affiliates, people acting on their behalf, and the crawlers, scrapers, training or evaluation pipelines, products and models they operate for Anthropic's benefit.
 
 Under the following conditions:
 

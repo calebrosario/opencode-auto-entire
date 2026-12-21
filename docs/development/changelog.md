@@ -18,6 +18,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Installation scripts (bash, PowerShell)
 - GitBook-style documentation structure
 
+### Changed
+- Relicensed from MIT to MITNC-1.0 (MIT + NO CLAUDE License)
+
 ### Security
 - No known security vulnerabilities
 
