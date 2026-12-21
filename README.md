@@ -1,7 +1,7 @@
 # OpenCode Auto-Entire
 
 [![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](https://github.com/yourusername/opencode-auto-entire)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-MITNC--1.0-green.svg)](LICENSE)
 [![OpenCode](https://img.shields.io/badge/OpenCode-plugin-orange.svg)](https://opencode.ai)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-MCP%20Server-blue.svg)](https://docs.anthropic.com)
 [![Codex CLI](https://img.shields.io/badge/Codex%20CLI-Skill%20%26%20MCP-green.svg)](https://developers.openai.com/codex)
@@ -656,7 +656,7 @@ Contributions welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guideli
 
 ## License
 
-MIT License - see [LICENSE](LICENSE) for details.
+MITNC-1.0 (MIT + NO CLAUDE License) - see [LICENSE](LICENSE) for details.
 
 ## Acknowledgments
 
